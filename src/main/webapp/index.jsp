@@ -1,18 +1,20 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <!DOCTYPE html>
-<html>
+<html lang="el">
 <head>
     <meta charset="UTF-8">
-    <title>Εφαρμογή Καταχώρησης Απολεσθέντων Αντικειμένων</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Απολεσθέντα Αντικείμενα</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
-    <h1 style="text-align: center;">Εφαρμογή Καταχώρησης Απολεσθέντων Αντικειμένων</h1>
+<main>
+    <h1>Εφαρμογή Καταχώρησης Απολεσθέντων Αντικειμένων</h1>
     <ul>
-        <h3><li><a href="insert.jsp">Εισαγωγή Αντικειμένου</a></li></h3>
-        <h3><li><a href="view_all.jsp">Εμφάνιση Αντικειμένων</a></li></h3>
+        <li><h3><a href="${pageContext.request.contextPath}/items?action=new">Εισαγωγή Αντικειμένου</a></h3></li>
+        <li><h3><a href="${pageContext.request.contextPath}/items">Εμφάνιση Αντικειμένων</a></h3></li>
     </ul>
-    <footer style="text-align: center; margin-top: 50px;">
-        Δημιουργήθηκε από Βερονίκη Κουρκούτα
-    </footer>
+    <footer>Δημιουργήθηκε από Βερονίκη Κουρκούτα</footer>
+</main>
 </body>
 </html>

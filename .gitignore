@@ -13,6 +13,5 @@ target/
 .DS_Store
 Thumbs.db
 
+# Βάση δεδομένων (δημιουργείται αυτόματα, δες schema.sql)
 *.db
-target/
-.idea/
